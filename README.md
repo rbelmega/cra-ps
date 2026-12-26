@@ -7,8 +7,8 @@ landing page is in Ukrainian.
 
 ## Stack and architecture
 
-- Next.js 16.4.6 App Router, React 19.3.1, TypeScript 7.0.2; exact dependencies and
-  commands live in `package.json` and `package-lock.json`.
+- Next.js 16.5.3 App Router, React 19.3.1, and TypeScript 7.1.2. See
+  `package.json` and `package-lock.json` for commands and exact versions.
 - Server-rendered/static pages with small client boundaries for browser effects.
 - SCSS Modules, shared app-document styles, Biome linting/formatting.
 - Markdown articles rendered with `react-markdown`, `remark-gfm`, and `rehype-highlight`.
