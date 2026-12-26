@@ -22,6 +22,9 @@ test("built homepage has canonical, social previews, and a truthful author profi
 	assert.equal(profile["@type"], "ProfilePage");
 	assert.equal(profile.mainEntity["@type"], "Person");
 	assert.equal(profile.mainEntity.name, "Rostyslav Belmeha");
+	assert.equal(profile.mainEntity.jobTitle, "Software Engineer");
+	assert.ok(html.includes("<title>Rostyslav Belmeha | Software Engineer</title>"));
+	assert.ok(tag(html, "name", "description").includes(profile.mainEntity.jobTitle));
 	assert.ok(profile.mainEntity.sameAs.includes("https://github.com/rbelmega"));
 	assert.equal(profile.mainEntity.worksFor, undefined);
 });

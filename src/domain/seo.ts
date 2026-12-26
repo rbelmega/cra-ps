@@ -4,9 +4,9 @@ import bio from "../../public/bio.json";
 // Keep canonical URLs independent of preview/development host names.
 export const SITE_URL = "https://www.belmeha.com";
 export const AUTHOR_NAME = "Rostyslav Belmeha";
-export const HOME_TITLE = `${AUTHOR_NAME} | ${bio.headline}`;
-export const HOME_DESCRIPTION =
-	"Front-end Engineer with 11+ years in frontend engineering for complex web applications and design systems, leveraging AI-assisted development workflows. React, Next.js, Angular, Node.js, NestJS.";
+export const AUTHOR_JOB_TITLE = bio.headline;
+export const HOME_TITLE = `${AUTHOR_NAME} | ${AUTHOR_JOB_TITLE}`;
+export const HOME_DESCRIPTION = `${AUTHOR_JOB_TITLE} with 11+ years building product interfaces. ${bio.summary} ${bio.stack.join(", ")}.`;
 
 export const defaultMetadata: Metadata = {
 	metadataBase: new URL(SITE_URL),
